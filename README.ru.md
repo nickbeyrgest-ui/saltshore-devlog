@@ -35,7 +35,8 @@
 
 | Дата | Этап |
 | --- | --- |
-| **[24.11.2026](devlog/2026-11-24-opening-story.ru.md)** | **Первые сюжетные события:** от кораблекрушения до родника |
+| **[03.12.2026](devlog/2026-12-03-world-taking-shape.ru.md)** | **Мир обретает форму:** развитие персонажа, инвентарь, экипировка и бой; в центре внимания — вступление и деревня |
+| [24.11.2026](devlog/2026-11-24-opening-story.ru.md) | Первые сюжетные события: от кораблекрушения до родника |
 | [23.11.2026](devlog/2026-11-23-opening-areas.ru.md) | Приняты три стартовые локации и улучшено исследование |
 | [22.11.2026](devlog/2026-11-22-combat.ru.md) | Новый этап работы над боёвкой |
 | [14.11.2026](devlog/2026-11-14-interface.ru.md) | Мира и игровой интерфейс |
@@ -58,4 +59,4 @@
 <p align="center"><img src="media/screens/crafting-screen.webp" alt="Крафт" width="74%"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/nickbeyrgest-ui/nickbeyrgest-ui/main/assets/branding/divider.svg" alt="" width="100%"></p>
-<p align="center"><sub>MARVOLLO STUDIO · SALTSHORE · Обновлено 24 ноября 2026 года</sub></p>
+<p align="center"><sub>MARVOLLO STUDIO · SALTSHORE · Обновлено 3 декабря 2026 года</sub></p>

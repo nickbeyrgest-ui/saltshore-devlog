@@ -35,7 +35,8 @@ Combat is still a work in progress. No public playable build has been released.
 
 | Date | Milestone |
 | --- | --- |
-| **[Nov 24, 2026](devlog/2026-11-24-opening-story.md)** | **The opening journey takes shape:** from shipwreck to the spring |
+| **[Dec 3, 2026](devlog/2026-12-03-world-taking-shape.md)** | **A world taking shape:** character progression, inventory, equipment and combat; the opening chapter and village in focus |
+| [Nov 24, 2026](devlog/2026-11-24-opening-story.md) | The opening journey takes shape: from shipwreck to the spring |
 | [Nov 23, 2026](devlog/2026-11-23-opening-areas.md) | Three opening areas approved and exploration improved |
 | [Nov 22, 2026](devlog/2026-11-22-combat.md) | Early combat reaches a new milestone |
 | [Nov 14, 2026](devlog/2026-11-14-interface.md) | Mira and the interface take shape |
@@ -58,4 +59,4 @@ Combat is still a work in progress. No public playable build has been released.
 <p align="center"><img src="media/screens/crafting-screen.webp" alt="Crafting" width="74%"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/nickbeyrgest-ui/nickbeyrgest-ui/main/assets/branding/divider.svg" alt="" width="100%"></p>
-<p align="center"><sub>MARVOLLO STUDIO · SALTSHORE · Last updated November 24, 2026</sub></p>
+<p align="center"><sub>MARVOLLO STUDIO · SALTSHORE · Last updated December 3, 2026</sub></p>
