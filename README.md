@@ -15,9 +15,9 @@
 
 A story-driven dark fantasy RPG for adults (18+). After a shipwreck, Mira wakes on an unfamiliar shore. What she discovers, whom she trusts, and the choices she makes will shape her journey.
 
-**Status:** In development · **Planned first public release:** December 31, 2026 · **Target length:** 1–2 hours
+**Status:** In development · **Planned first public release:** December 31, 2026
 
-<sub>The date and length are targets for the first public version, not a confirmed release.</sub>
+<sub>The date may change as development progresses.</sub>
 
 ## Development progress
 
@@ -27,7 +27,7 @@ A story-driven dark fantasy RPG for adults (18+). After a shipwreck, Mira wakes 
 | Resource gathering, basic crafting, character and equipment screens | Improving combat animations and consistency | More quests, relationships and branching choices |
 | Exploration interactions and the early combat prototype | Making player choices more meaningful | Expanding the island and its inhabitants |
 
-Combat is still a work in progress. No public playable build has been released.
+Combat is still a work in progress. No public playable build has been released. [Follow Marvollo Studio on itch.io](https://marvollostudio.itch.io/saltshore) for updates or visit the [official site](https://marvollostudio.com/?utm_source=github&utm_medium=referral&utm_campaign=saltshore_prelaunch&utm_content=devlog_post).
 
 <p align="center"><img src="https://raw.githubusercontent.com/nickbeyrgest-ui/nickbeyrgest-ui/main/assets/branding/divider.svg" alt="" width="100%"></p>
 
