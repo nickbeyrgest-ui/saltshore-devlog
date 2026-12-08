@@ -37,6 +37,7 @@
 
 | Дата | Этап |
 | --- | --- |
+| **[08.12.2026](devlog/2026-12-08-opening-in-six-frames.ru.md)** | **Вступление в шести кадрах:** берег, вход в пещеру, инвентарь, экран персонажа, побережье и лесная поляна |
 | **[03.12.2026](devlog/2026-12-03-world-taking-shape.ru.md)** | **Мир обретает форму:** развитие персонажа, инвентарь, экипировка и бой; в центре внимания — вступление и деревня |
 | [24.11.2026](devlog/2026-11-24-opening-story.ru.md) | Первые сюжетные события: от кораблекрушения до родника |
 | [23.11.2026](devlog/2026-11-23-opening-areas.ru.md) | Приняты три стартовые локации и улучшено исследование |
@@ -47,18 +48,22 @@
 
 ## Кадры из игры
 
-<sub>Кадры русскоязычной версии в разработке. Оформление может измениться до релиза.</sub>
-
-<p align="center"><img src="media/screens/title-screen.webp" alt="Главное меню Saltshore" width="100%"></p>
-
-<p align="center"><img src="media/screens/pause-menu-mira.webp" alt="Мира в игровом меню" width="74%"></p>
+<sub>Кадры из текущей сборки. Оформление может измениться до релиза.</sub>
 
 <p align="center">
-<img src="media/screens/character-stats.webp" alt="Характеристики" width="49%">
-<img src="media/screens/equipment-screen.webp" alt="Экипировка" width="49%">
+<img src="media/screens/01-mira-intro-beach.webp" alt="Мира на берегу после кораблекрушения" width="49%">
+<img src="media/screens/02-lantern-cave-entry.webp" alt="Вход в пещеру, освещённый фонарём" width="49%">
 </p>
 
-<p align="center"><img src="media/screens/crafting-screen.webp" alt="Крафт" width="74%"></p>
+<p align="center">
+<img src="media/screens/03-inventory.webp" alt="Инвентарь" width="49%">
+<img src="media/screens/04-character-equipment.webp" alt="Экран персонажа" width="49%">
+</p>
+
+<p align="center">
+<img src="media/screens/05-gameplay-beach.webp" alt="Игровой отрезок на побережье" width="49%">
+<img src="media/screens/06-forest-clearing.webp" alt="Лесная поляна" width="49%">
+</p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/nickbeyrgest-ui/nickbeyrgest-ui/main/assets/branding/divider.svg" alt="" width="100%"></p>
-<p align="center"><sub>MARVOLLO STUDIO · SALTSHORE · Обновлено 3 декабря 2026 года</sub></p>
+<p align="center"><sub>MARVOLLO STUDIO · SALTSHORE · Обновлено 8 декабря 2026 года</sub></p>
